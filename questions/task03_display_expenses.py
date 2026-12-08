@@ -29,3 +29,16 @@ expenses = [
 ]
 
 # Write your solution below
+
+expenses = [
+    {"category": "Food and Beverage", "amount": 50000},
+    {"category": "Transportation", "amount": 20000},
+    {"category": "Entertainment", "amount": 100000},
+]
+
+# Write your solution below
+print(f"{'No':<3} {'Category':<20} {'Amount'}")
+print()
+
+for index, expense in enumerate(expenses, start=1):
+    print(f"{index:<3} {expense['category']:<20} {expense['amount']}")

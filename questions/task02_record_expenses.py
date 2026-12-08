@@ -24,3 +24,19 @@ expenses = [
 """
 
 # Write your solution below
+
+expenses = []
+
+for i in range(5):
+    print(f"\nExpense {i + 1}:")
+    category = input("Enter category: ")
+    amount = int(input("Enter amount: "))  # Use float() if decimal amounts are expected
+
+    expense = {
+        "category": category,
+        "amount": amount
+    }
+    expenses.append(expense)
+
+print("\nRecorded Expenses:")
+print(expenses)
